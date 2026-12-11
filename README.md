@@ -56,13 +56,13 @@ System Design · Micro-frontends · Multi-tenancy · Role-based access control �
       <p>AI-enabled financial reconciliation system that matches bank transactions to invoices using deterministic rules and Gemini function calling. Asynchronous CSV processing, decision review and audit logs support traceable reconciliation workflows.</p>
       <p><code>React</code> <code>Python</code> <code>FastAPI</code> <code>Gemini API</code> <code>PostgreSQL</code> <code>RabbitMQ</code> <code>Docker</code></p>
       <p>Read-only MCP analytics · RAG-based audit verification · LLM evaluation</p>
-      <p><a href="https://github.com/Rohit-gi2/reconciliation-agent">Source code →</a></p>
+      <a href="https://github.com/Rohit-gi2/reconciliation-agent">Source code →</a><br><br>
     </td>
     <td width="50%" valign="top">
       <h3>02 · Inventrac</h3>
       <p>Full-stack inventory tracking application with product search, sorting and CRUD workflows, backed by a REST API and relational database.</p>
       <p><code>React</code> <code>FastAPI</code> <code>PostgreSQL</code></p>
-      <p><a href="https://github.com/Rohit-gi2/inventrac">Source code →</a></p>
+      <a href="https://github.com/Rohit-gi2/inventrac">Source code →</a><br><br>
     </td>
   </tr>
   <tr>
@@ -70,13 +70,13 @@ System Design · Micro-frontends · Multi-tenancy · Role-based access control �
       <h3>03 · Atmospheric Products Platform</h3>
       <p>Scientific data visualization platform for browsing, filtering and visualizing 15+ cryosphere and polar wind products, with optimized database queries and automated image synchronization.</p>
       <p><code>React</code> <code>Tailwind CSS</code> <code>Node.js</code> <code>Python</code> <code>MySQL</code> <code>GraphQL APIs</code> <code>Docker</code></p>
-      <p><a href="https://stratus.ssec.wisc.edu/data/">Website →</a></p>
+      <a href="https://stratus.ssec.wisc.edu/data/">Website →</a><br><br>
     </td>
     <td width="50%" valign="top">
       <h3>04 · Global Cryosphere Watch</h3>
       <p>Scientific research website modernization at UW–Madison SSEC. Developed a custom PHP theme and plugins, JavaScript based filtering across 5 tables and download functionality for snow trackers.</p>
       <p><code>JavaScript</code><code>MySQL</code> <code>PHP</code> <code>Bootstrap</code></p>
-      <p><a href="https://globalcryospherewatch.org/">Website →</a></p>
+      <a href="https://globalcryospherewatch.org/">Website →</a><br><br>
     </td>
   </tr>
   <tr>
@@ -84,7 +84,7 @@ System Design · Micro-frontends · Multi-tenancy · Role-based access control �
       <h3>05 · Admin Dashboard</h3>
       <p>Interactive admin panel with dynamic area charts, client-side navigation, pagination and organized data views.</p>
       <p><code>React</code> <code>Recharts</code> <code>Context API</code> <code>React Router</code></p>
-      <p><a href="https://react-admin-chart.netlify.app/">Dashboard →</a></p>
+      <a href="https://react-admin-chart.netlify.app/">Dashboard →</a><br><br>
     </td>
   </tr>
 </table>
