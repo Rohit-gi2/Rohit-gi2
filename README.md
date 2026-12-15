@@ -27,7 +27,7 @@ My experience spans healthcare transportation, scientific research, order manage
 
 **Frontend · Core expertise**
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,html,css,sass,tailwind,materialui&amp;perline=10" alt="React, TypeScript, JavaScript, Next.js, Redux, HTML, CSS, Sass, Tailwind CSS, Material UI" />
+<img src="https://skillicons.dev/icons?i=react,angular,ts,js,nextjs,redux,html,css,sass,tailwind,materialui&amp;perline=10" alt="React, Angular, TypeScript, JavaScript, Next.js, Redux, HTML, CSS, Sass, Tailwind CSS, Material UI" />
 
 React Query · Zustand · Context API · Ant Design · Storybook · Recharts
 
@@ -55,7 +55,7 @@ System Design · Micro-frontends · Multi-tenancy · Role-based access control �
       <h3>01 · Bank-to-Invoice Reconciliation</h3>
       <p>AI-enabled financial reconciliation system that matches bank transactions to invoices using deterministic rules and Gemini function calling. Asynchronous CSV processing, decision review and audit logs support traceable reconciliation workflows.</p>
       <p><code>React</code> <code>Python</code> <code>FastAPI</code> <code>Gemini API</code> <code>PostgreSQL</code> <code>RabbitMQ</code> <code>Docker</code></p>
-      <p>Read-only MCP analytics · RAG-based audit verification · LLM evaluation</p>
+      <p>Planned features: · RAG-based audit verification · Read-only MCP analytics · LLM evaluation</p>
       <a href="https://github.com/Rohit-gi2/reconciliation-agent">Source code →</a><br><br>
     </td>
     <td width="50%" valign="top">
@@ -89,7 +89,7 @@ System Design · Micro-frontends · Multi-tenancy · Role-based access control �
   </tr>
 </table>
 
-**Additional projects:** [Claims CRM](https://github.com/Rohit-gi2/mini-crm-challenge) · [Personal Portfolio](https://rohit-portfolio-gamma.vercel.app/) · Badger Chat · ZARA Redesign
+**Additional projects:** [Claims CRM challenge](https://github.com/Rohit-gi2/mini-crm-challenge) · [Personal Portfolio](https://rohit-portfolio-gamma.vercel.app/) · [Badger Chat](https://github.com/Rohit-gi/badgerchat-web) · [ZARA Redesign](https://drive.google.com/file/d/1-A-n2RpKmcWzwhiAJ7y8cFcM_2z8g8eF/view?usp=sharing)
 
 [Explore all portfolio projects →](https://rohit-portfolio-gamma.vercel.app/)
 
@@ -100,7 +100,7 @@ System Design · Micro-frontends · Multi-tenancy · Role-based access control �
 ### Mobility Direct | MTM Health
 Multi-tenant platform for ADA paratransit eligibility and certification workflows.
 - Developed permission-aware interfaces, reusable components and case management features.
-- Integrated real-time document generation status using SignalR and improved accessible form rendering.
+- Integrated real-time document generation status using SignalR Websocket and improved accessible form rendering.
 
 `React` `TypeScript` `Zustand` `React Query` `Ant Design` `C#/.NET APIs` `AWS S3`
 
@@ -144,9 +144,11 @@ I am open to opportunities in frontend engineering, full-stack development and A
 
 [Portfolio](https://rohit-portfolio-gamma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rohit-k96) · [Email](mailto:rohit.uw7@gmail.com)
 
+[Old GitHub account →](https://github.com/Rohit-gi)
+
 ## 09 / Beyond the code
 
-Away from the keyboard, I am a curious food explorer who turns the kitchen into a tasting lab, experimenting with recipes and bringing North Indian flavors to life.
+Away from the keyboard, I am a curious food explorer who turns the kitchen into a tasting lab, experimenting with recipes and bringing Indian flavors to life.
 
 <div align="center">
   <img src="assets/footer.svg" width="100%" alt="Design with empathy. Engineer with purpose." />
