@@ -91,7 +91,8 @@ System Design · Micro-frontends · Multi-tenancy · Role-based access control �
 
 **Additional projects:** [Claims CRM challenge](https://github.com/Rohit-gi2/mini-crm-challenge) · [Personal Portfolio](https://rohit-portfolio-gamma.vercel.app/) · [Badger Chat](https://github.com/Rohit-gi/badgerchat-web) · [ZARA Redesign](https://drive.google.com/file/d/1-A-n2RpKmcWzwhiAJ7y8cFcM_2z8g8eF/view?usp=sharing)
 
-[Explore all portfolio projects →](https://rohit-portfolio-gamma.vercel.app/)
+[Explore my portfolio →](https://rohit-portfolio-gamma.vercel.app/)
+[See old GitHub projects →](https://github.com/Rohit-gi)
 
 ## 05 / Selected professional work
 
@@ -143,8 +144,6 @@ Built planning, supplier capacity and administrative configuration workflows, co
 I am open to opportunities in frontend engineering, full-stack development and AI-powered applications. I enjoy collaborating on products that make complex workflows simpler.
 
 [Portfolio](https://rohit-portfolio-gamma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rohit-k96) · [Email](mailto:rohit.uw7@gmail.com)
-
-[Old GitHub account →](https://github.com/Rohit-gi)
 
 ## 09 / Beyond the code
 
