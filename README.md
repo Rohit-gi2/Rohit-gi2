@@ -55,8 +55,8 @@ System Design · Micro-frontends · Multi-tenancy · Role-based access control �
       <h3>01 · Bank-to-Invoice Reconciliation</h3>
       <p>AI-enabled financial reconciliation system that matches bank transactions to invoices using deterministic rules and Gemini function calling. Asynchronous CSV processing, decision review and audit logs support traceable reconciliation workflows.</p>
       <p><code>React</code> <code>Python</code> <code>FastAPI</code> <code>Gemini API</code> <code>PostgreSQL</code> <code>RabbitMQ</code> <code>Docker</code></p>
-      <p>Planned features: · RAG-based audit verification · Read-only MCP analytics · LLM evaluation</p>
-      <a href="https://github.com/Rohit-gi2/reconciliation-agent">Source code →</a><br><br>
+      <p>Features: · RAG-based audit verification · Read-only MCP analytics · LLM evaluation</p>
+      <a href="https://reconciliation-agent.fnurohit65.workers.dev">Interactive demo →</a> · <a href="https://github.com/Rohit-gi2/reconciliation-agent">Source code →</a><br><br>
     </td>
     <td width="50%" valign="top">
       <h3>02 · Inventrac</h3>
@@ -91,8 +91,9 @@ System Design · Micro-frontends · Multi-tenancy · Role-based access control �
 
 **Additional projects:** [Claims CRM challenge](https://github.com/Rohit-gi2/mini-crm-challenge) · [Personal Portfolio](https://rohit-portfolio-gamma.vercel.app/) · [Badger Chat](https://github.com/Rohit-gi/badgerchat-web) · [ZARA Redesign](https://drive.google.com/file/d/1-A-n2RpKmcWzwhiAJ7y8cFcM_2z8g8eF/view?usp=sharing)
 
-[Explore my portfolio →](https://rohit-portfolio-gamma.vercel.app/)
-[See old GitHub projects →](https://github.com/Rohit-gi)
+[Explore my latest portfolio →](https://rohit-portfolio-gamma.vercel.app/)
+
+<b>View my past projects here:</b> [See projects →](https://github.com/Rohit-gi)
 
 ## 05 / Selected professional work
 
